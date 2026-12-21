@@ -2,7 +2,7 @@ name: Sync Workouts
 
 on:
   schedule:
-    - cron: '7,37 * * * *'
+    - cron: '8,38 * * * *'
   workflow_dispatch: {}
   repository_dispatch:
     types: [sync-trigger]
